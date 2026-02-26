@@ -1,0 +1,4 @@
+name: Test power automate
+on:
+  repository_dispatch:
+  workflow_dispatch:
